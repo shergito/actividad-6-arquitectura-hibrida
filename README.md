@@ -36,3 +36,5 @@ def califica_credito(es_persona_natural, tiene_vivienda, ingreso, tiene_deudas, 
     if not capacidad_pago:
         return "No califica"
     return "Califica"
+``` id="readme2"
+![Grafo](grafo.png)
